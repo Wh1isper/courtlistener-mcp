@@ -106,7 +106,7 @@ def prepare_choices_str(
             for c in choices[:snippet_count]
         )
         return (
-            f"This field has {len(choices)} valid choices. "
+            f"This field lists {len(choices)} choices. "
             f"Examples: {snippet}, ...\n\n"
             f"Use the `get_choices` tool with "
             f'field_name="{field_name}" to see all choices.'

@@ -5,7 +5,7 @@
 **Search**
 
 - **Source:** `courtlistener_mcp/tools/search.py`
-- **Estimated definition size:** ~2977 tokens (description ~69, input schema ~2832; cl100k_base)
+- **Estimated definition size:** ~2983 tokens (description ~69, input schema ~2838; cl100k_base)
 - **Parameters:** 47 (0 required)
 - **Raw input schema:** [`search.inputs.json`](./search.inputs.json)
 
@@ -90,11 +90,11 @@ Valid choices:
 
 string | array of string | null · optional
 
-Court ID or space-separated list of IDs. State intermediate appellate courts use a single statewide ID (`texapp`, `fladistctapp`, `lactapp`, `calctapp`); never append district numbers.
+Court ID or space-separated list of IDs. A parent court's ID, such as `texapp`, includes its child courts, such as `txctapp1`. More courts are accepted than are listed; find their IDs with the `courts` endpoint.
 
 Valid when type in: ['o', 'r', 'rd', 'd', 'p', 'oa']
 
-This field has 483 valid choices. Examples: scotus (Supreme Court of the United States), ca1 (Court of Appeals for the First Circuit), ca2 (Court of Appeals for the Second Circuit), ca3 (Court of Appeals for the Third Circuit), ca4 (Court of Appeals for the Fourth Circuit), ...
+This field lists 483 choices. Examples: scotus (Supreme Court of the United States), ca1 (Court of Appeals for the First Circuit), ca2 (Court of Appeals for the Second Circuit), ca3 (Court of Appeals for the Third Circuit), ca4 (Court of Appeals for the Fourth Circuit), ...
 
 Use the `get_choices` tool with field_name="court" to see all choices.
 
@@ -312,7 +312,7 @@ string | null · optional
 
 Valid when type in: ['p']
 
-This field has 59 valid choices. Examples: AL (Alabama), AK (Alaska), AS (American Samoa), AZ (Arizona), AR (Arkansas), ...
+This field lists 59 choices. Examples: AL (Alabama), AK (Alaska), AS (American Samoa), AZ (Arizona), AR (Arkansas), ...
 
 Use the `get_choices` tool with field_name="dob_state" to see all choices.
 

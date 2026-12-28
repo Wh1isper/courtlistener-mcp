@@ -5,8 +5,8 @@ from courtlistener_mcp.tools.base import MCPTool
 
 
 class GetChoicesTool(MCPTool):
-    """List every valid value for a field whose choices are too long to
-    include in its schema.
+    """List the choices for a field whose list is too long to include in
+    its schema.
 
     Only the fields named in `field_name` need this; every other choice
     field lists its values in the schema where it appears.

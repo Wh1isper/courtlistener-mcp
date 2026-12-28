@@ -5,14 +5,14 @@
 **Get Field Choices**
 
 - **Source:** `courtlistener_mcp/tools/get_choices.py`
-- **Estimated definition size:** ~240 tokens (description ~46, input schema ~115; cl100k_base)
+- **Estimated definition size:** ~239 tokens (description ~45, input schema ~115; cl100k_base)
 - **Parameters:** 1 (1 required)
 - **Raw input schema:** [`get_choices.inputs.json`](./get_choices.inputs.json)
 
 ## Description
 
-List every valid value for a field whose choices are too long to
-include in its schema.
+List the choices for a field whose list is too long to include in
+its schema.
 
 Only the fields named in `field_name` need this; every other choice
 field lists its values in the schema where it appears.
